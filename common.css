@@ -729,7 +729,7 @@ html:has(.deck) {
   height: auto;
   aspect-ratio: auto;
   object-fit: contain;
-  border-radius: 12px;
+  border-radius: 2px;
 }
 
 .trailer-frame-wrap {
