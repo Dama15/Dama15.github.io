@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <link rel="icon" type="image/png" href="Assets/Logo_Cyan_128_B.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DaMa Games | From Scratch</title>
+  <title>DaMa | From Scratch</title>
   <link rel="stylesheet" href="common.css">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPZ3BDSW4B"></script>
@@ -196,7 +196,7 @@
   const carouselControls = document.querySelectorAll('.carousel-control');
 
   function updateCarouselControls() {
-    if (!imageGrid || !carouselControls.length) return;
+    if (!imageGrid ||!carouselControls.length) return;
     const maxScroll = imageGrid.scrollWidth - imageGrid.clientWidth;
     carouselControls[0].disabled = imageGrid.scrollLeft <= 1;
     carouselControls[1].disabled = imageGrid.scrollLeft >= maxScroll - 1;
