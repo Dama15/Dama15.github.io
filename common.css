@@ -426,6 +426,18 @@ html:has(.deck) {
   text-align: center;
 }
 
+.join-discord-link {
+  display: block;
+  width: min(100%, 600px);
+  margin: 1.5rem auto 0;
+}
+
+.join-discord-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .homepage-trailer-wrap {
   width: 100%;
   max-width: 1100px;
